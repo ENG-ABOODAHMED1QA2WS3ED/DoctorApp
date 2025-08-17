@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6F9"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    tools:context=".fragmentsold.ProfileFragment">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Profile"
+        android:textColor="#0D1B34"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <ImageView
+        android:id="@+id/iv_profile_pic"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/health_logo" />
+
+    <Button
+        android:id="@+id/btn_edit_profile"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="Edit Profile"
+        android:backgroundTint="#3F51B5"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btn_about"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="About Me"
+        android:background="@drawable/profile_button_background"
+        android:textColor="#0D1B34"
+        android:layout_marginTop="32dp"/>
+
+    <Button
+        android:id="@+id/btn_appointment"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="My Appointment"
+        android:background="@drawable/profile_button_background"
+        android:textColor="#0D1B34"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btn_support"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Help &amp; Support"
+        android:background="@drawable/profile_button_background"
+        android:textColor="#0D1B34"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btn_setting"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Setting"
+        android:background="@drawable/profile_button_background"
+        android:textColor="#0D1B34"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btn_logout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Log Out"
+        android:background="@drawable/profile_button_background"
+        android:textColor="#0D1B34"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
